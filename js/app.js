@@ -35,15 +35,15 @@ const voucherCodes = {
   18: 'bjUnTaHsVN2X',
   19: 'KWe5wXDqbfFY',
   20: 'HEUeLJhg7x2p',
-  21: 'zLZBJEcwZ3do',
-  22: 'tvHwxq2pUY39',
-  23: 'YL4AB-0QELB-4JZXB',
-  24: 'QWN8Q-W6IY7-EGBRF',
-  25: 'FQNLP-M4CPT-QXYER',
-  26: 'KF6ZF-9WPA5-9FV3A',
-  27: '9EHMA-9F9FM-N383X',
-  28: 'KK7HD-G4CJK-ZZD0K',
-  29: 'ZJ9HF-0DB6X-67TYJ'
+  21: 'ALLEGRO-CODE-6',
+  22: 'ALLEGRO-CODE-7',
+  23: 'STEAM-CODE-1',
+  24: 'STEAM-CODE-2',
+  25: 'STEAM-CODE-3',
+  26: 'STEAM-CODE-4',
+  27: 'STEAM-CODE-5',
+  28: 'STEAM-CODE-6',
+  29: 'STEAM-CODE-7'
 };
 const voucherGroups = [
   { title: 'Wild Horse Fund', from: 1, to: 1, image: 'assets/art/vouchers/voucher-cwhf.png', externalUrl: 'https://fluxee.app/kcm2026/CWHF.html' },
@@ -51,7 +51,7 @@ const voucherGroups = [
   { title: 'Zalando', from: 9, to: 15, image: 'assets/art/vouchers/voucher-zalando.png' },
   { title: 'Allegro', from: 16, to: 22, image: 'assets/art/vouchers/voucher-allegro.png' },
   { title: 'Steam', from: 23, to: 29, image: 'assets/art/vouchers/voucher-steam.png' },
-  { title: 'DTB Stuttgart', from: 30, to: 30, image: 'assets/art/vouchers/voucher-DTB_Stuttgart.png', externalUrl: 'https://katesjourney.eu/adventure.html' }
+  { title: 'DTB Stuttgart', from: 30, to: 30, image: 'assets/art/vouchers/voucher-DTB_Stuttgart.png', externalUrl: 'https://kates-journey-private-adventure.digeor.workers.dev/adventure.html' }
 ];
 const VOUCHER_CODE_PLACEHOLDER = 'Code to be added';
 
